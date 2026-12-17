@@ -1,6 +1,7 @@
 # İstanbul’da konut ilan fiyatı tahmini
 
-Esma Hacıhasanoğlu ve İbrahim Ercan Gedik
+- Esma Hacıhasanoğlu (1306230007)
+- İbrahim Ercan Gedik (1306220062)
 
 Bu Streamlit uygulaması, İstanbul’daki bir dairenin özelliklerinden yola çıkarak 2027, 2028 veya 2029 yılının son çeyreği için TL cinsinden tahmini ilan fiyatı gösterir. Sonuçlar Türkiye konut fiyat endeksine dayalı senaryolardır. Gerçek satış fiyatları farklı olabilir.
 

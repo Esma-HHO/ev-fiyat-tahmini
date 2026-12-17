@@ -1,6 +1,6 @@
 # İstanbul’da konut fiyatı tahmini
 
-**Esma Hacıhasanoğlu · İbrahim Ercan Gedik**  
+**Esma Hacıhasanoğlu (1306230007) · İbrahim Ercan Gedik (1306220062)**<br>
 Makine öğrenmesi dönem projesi • Aralık 2026
 
 ## 1 / Problem ve veri seçimi
